@@ -1,93 +1,102 @@
-# Privacy Policy
-This privacy policy is designed to provide transparency to your use of SanxyNet application Unique Note for Android devices. 
-This android application allows users to write and manage notes.
-I built the Unique Note app as a Freemium app. This SERVICE is provided by Yusuf Adefolahan at no cost and is intended for use as it is.
+# Privacy Policy — Unique Note
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+**Effective date: 16 November 2026**
+**App:** Unique Note for Android
+**Developer:** Yusuf Adefolahan
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Unique Note unless otherwise defined in this Privacy Policy.
 
-## Information Collection and Use
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to Email address. The information that I request is retained on your device and is not collected by me in any way
+This policy explains what information Unique Note uses, why, where it goes, and the choices you have. It replaces all earlier versions.
 
-The app does use third party services that may collect information used to identify you.
+## The short version
 
-Link to privacy policy of third party service providers used by the app
-* [Google Play Services](https://www.google.com/policies/privacy/)
-* [AdMob](https://support.google.com/admob/answer/6128543?hl=en/)
-* [Firebase Analytics](https://firebase.google.com/policies/analytics/)
-* [StartApp](https://portal.startapp.com/#/pub/reports/analytics)
+- **Your notes stay on your phone.** We (the developer) do not run a server that receives your notes, checklists, attachments, voice recordings, drawings, passwords or locations. We cannot read them.
+- **Backups go only where you choose:** to your own Google Drive or to your phone's storage.
+- **There are no ads** in Unique Note, and no advertising ID is used.
+- We use **Google services** for a few things you can see below: anonymous usage statistics (Firebase Analytics), app announcements (Firebase Cloud Messaging), purchases (Google Play Billing), Google Drive backup, location for place reminders, and document scanning.
+- We **never sell** your information.
 
-## Cloud
-Your data can be synchronized with your own cloud account at Google Drive. Restoring your data from a cloud to a new phone or tablet. 
-Your phone and tablet could be also synchronized between each other via a cloud. Please visit Google’s privacy policy  to learn how 
-Google treats your personal data and protects your privacy when using Google Services (Google Drive).
+## 1. Information stored on your device
 
-## Advertising
-Unique Note app may display banner ads served by AdMob. 
-Advertising helps us to keep our app free for you to use. 
-Ads won’t be displayed after purchasing “Premium” in-app product.
+Everything you create in Unique Note is stored in the app's private storage on your device:
 
-AdMob/StartApp is an advertising service provided by AdMob Google Inc. 
-AdMob/StartApp may use and collect anonymous data about your interests to customize advertising in our app. To do that AdMob uses unique 
-user-resettable Advertising ID, provided by Google Play services. Advertising ID enables users to reset their identifier 
-or opt out of personalized ads (interest-based ads) within Google Play apps (including our app).
+| What | Where it stays |
+|---|---|
+| Notes, checklists, titles, colours, labels, folders, templates, smart folders | On your device |
+| Images, files, PDFs, scans, drawings and voice recordings you attach | On your device |
+| Reminders (time, and places you choose for place reminders) | On your device |
+| Your app PIN / fingerprint setting and your locked-notes password check | On your device |
 
-In order to understand Google’s use of Data, consult Google’s partner policy.
+**Locked notes** (Premium) are encrypted on your device with AES-256 using a key made from your notes password. The password itself is never stored or sent anywhere; only a check value is kept so the app can tell you if you typed it wrong. If you forget it, nobody — including us — can recover locked notes. Attachments of a locked note are not encrypted.
 
-Opt out of seeing personalized ads
+Uninstalling the app, or using **Erase all notes** (Settings → Backup & restore), deletes this information from your device.
 
-It is possible to opt out of interest-based advertising on your Android device.
+## 2. Backup and restore
 
-Open the “Settings” application on your Android device and select the “Google” menu item. Depending on your device, this option 
-may not be visible on the main menu but you may use the search function at the top of the Settings menu to find it. From there, 
-select the “Ads” sub-item and activate the option “Opt out of Ads Personalisation” to prevent the creation of profiles and the 
-display of personalized advertising. You can delete the advertising ID in the same menu at any time (“Reset advertising ID”), 
-then a new ID will be created which will not be merged with the previously collected data.
+- **Google Drive backup (optional).** If you sign in with Google, the app uses your Google account email only to connect to your own Google Drive, and stores the backup file in the app's private folder in your Drive. Premium users can turn on a daily automatic backup. We do not receive this backup. Google's handling of Drive data is covered by the [Google Privacy Policy](https://policies.google.com/privacy).
+- **Phone backup (optional).** The app can save a backup file to your phone's storage or a location you pick.
 
-Please note that if you choose to “opt out” it does not mean that you will no longer receive advertising. It just means that 
-the advertising you see displayed will not be customized to you and your interests and may be less relevant to you.
+## 3. Features that use permissions
 
-## Required Permissions
-Unique Note requires the following permissions:
+Unique Note asks for a permission only when you use the feature that needs it. You can refuse or withdraw any permission in Android Settings; the rest of the app keeps working.
 
-Network communication (ACCESS_NETWORK_STATE, BILLING, INTERNET)
+| Permission | Used for | What happens to the data |
+|---|---|---|
+| **Location — precise, approximate and "all the time" (background)** | **Place reminders** (Premium): to notify you when you arrive at a place you chose for a note, even when the app is closed. Also "Use where I am now" when setting a place. | The places you choose are stored only on your device. Arrival is detected by Google Play services' geofencing on your device. Your location is **not** sent to us, not shared, not used for ads, and not tracked over time. Location is used only while you have an active place reminder. Before asking, the app shows an explanation screen. Removing all place reminders stops location use. |
+| **Address search (place reminders)** | Turning an address you type into a place on the map. | The text you type is sent to Google's location service by Android's Geocoder to find the place. |
+| **Microphone** | Voice notes and dictation (Premium). | Voice notes are recorded and stored only on your device. Dictation uses your device's speech-recognition service (for example, Google), which may process the audio under its own privacy policy. |
+| **Camera** | Taking a photo or scanning a document to attach to a note. | Photos and scans are stored only on your device. Document scanning uses Google Play services' document scanner; text recognition ("copy text from image") runs on your device. |
+| **Notifications** | Time reminders, place reminders, backup status and app announcements. | — |
+| **Alarms & reminders, run at startup** | Delivering reminders on time and setting them up again after the phone restarts. | — |
+| **Internet** | Google Drive backup, purchases, the web clipper, Firebase services. | See sections 2, 4 and 5. |
+| **Storage (Android 9 and older only)** | Saving and restoring phone backups. | — |
 
-Permissions are required due to synchronization purposes.
+## 4. Web clipper
 
-Storage (WRITE_EXTERNAL_STORAGE)/(READ_EXTERNAL_STORAGE)
+When you share a web link to Unique Note ("Save to Unique Note"), the app downloads that page **directly from the website** to read its title and short description, and saves them with the link in a new note. Nothing about this is sent to us. The website receives a normal request from your device (including your IP address), as when you open the link in a browser.
 
-Permissions are required due to Export & Backup/Restore to device staorage purposes.
+## 5. Third-party services
 
-## Log Data
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+| Service | Purpose | Data involved |
+|---|---|---|
+| **Firebase Analytics** (Google) | Understanding how the app is used and which features are popular, so we can improve it. | Anonymous usage events, app version, device model, OS version, approximate country, an app-instance identifier. **Never the content of your notes.** |
+| **Firebase Cloud Messaging** (Google) | Sending app notifications such as announcements of new features or important updates. | A device registration token generated by Firebase. No note content. |
+| **Google Play Billing** | Buying Unique Note Premium. | Purchase is handled by Google Play; we receive only whether Premium is active. We never see your payment details. |
+| **Google Sign-In & Google Drive API** | Backup to your own Google Drive (optional). | Your Google account email, used on your device to connect to your Drive. |
+| **Google Play services** (location, document scanner, text recognition, in-app review) | Place reminders, scanning, reading text from images, letting you rate the app. | As described above. |
 
-## Cookies
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+Each of these is governed by Google's policies: [Google Privacy Policy](https://policies.google.com/privacy), [Firebase privacy information](https://firebase.google.com/support/privacy), [Google Play Terms](https://play.google.com/about/play-terms/).
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+## 6. Log data
 
-## Service Providers
-I may employ third-party companies and individuals due to the following reasons:
-* To facilitate our Service;
-* To provide the Service on our behalf;
-* To perform Service-related services; or
-* To assist us in analyzing how our Service is used.
+If the app runs into an error, Google services used by the app may collect diagnostic information such as device model, Android version, app version, and the time of the error. This is used only to fix problems.
 
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+## 7. What we do not do
 
-## Security
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+- We do not sell, rent or trade your personal information.
+- We do not show ads or use the advertising ID.
+- We do not read, upload or analyse the content of your notes.
+- We do not track your location in the background except to detect arrival at places you have set for place reminders.
 
-## Links to Other Sites
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+## 8. Data security
 
-## Children’s Privacy
-These Services do not address anyone under the age of 10. I do not knowingly collect personally identifiable information from children under 10. In the case I discover that a child under 10 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do necessary actions.
+Your notes are kept in the app's private storage, which other apps cannot read. You can protect the app with a PIN or fingerprint, and lock individual notes with a password. Data sent to Google services travels over encrypted connections (HTTPS). No method of storage or transmission is 100% secure, but we use industry-standard protections.
 
-## Changes to This Privacy Policy
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
+## 9. Your choices and data deletion
 
-## Contact Us
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me.
+- **Delete your notes:** delete them in the app, use **Erase all notes** in Settings → Backup & restore, or uninstall the app.
+- **Delete your Drive backup:** in Google Drive, go to *Settings → Manage apps → Unique Note → Delete hidden app data*.
+- **Stop location use:** remove your place reminders, or turn off Location for Unique Note in Android Settings.
+- **Stop announcements:** turn off Unique Note notifications in Android Settings.
+- **Analytics data deletion:** email us and we will request deletion of analytics data linked to your app instance.
+
+## 10. Children
+
+Unique Note is a general productivity app and is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has given us personal information, contact us and we will delete it.
+
+## 11. Changes to this policy
+
+We may update this policy when the app changes. The new version will be posted at this page with a new effective date, and important changes will be announced in the app's "What's new".
+
+## 12. Contact
+
+Questions or requests about privacy: **yusufadefolahan@gmail.com**
