@@ -4,6 +4,16 @@
 
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/sanxy/Unique-Note/blob/master/LICENSE) 
 
+## Website
+
+The standalone website is in this repository. Preview locally with `python3 -m http.server 8000` and open `http://localhost:8000`.
+
+- `index.html` – Unique Note homepage and features
+- `privacy-policy.html` – HTML version of the existing Android privacy policy
+- `support.html` – contact information and frequently asked questions
+
+The website is ready for GitHub Pages deployment from the root of the `master` branch. The original `PrivacyPolicy.md` remains the source policy text.
+
 ## Download
 <a href="https://play.google.com/store/apps/details?id=com.sanxynet.uniquenote">
     <img alt="Get it on Google Play"
